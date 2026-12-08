@@ -1,7 +1,8 @@
 ---
 title: "Disturbo bipolare: sintomi e trattamento"
+seoTitle: "Disturbo bipolare: sintomi, tipo 1 e 2, ICD-10 F31"
 description: "Disturbo bipolare di tipo I e II, ciclotimia. Approccio neurobiologico, stabilizzatori dell’umore, farmacogenomica e rTMS con lo psichiatra Paschalis Gkikas ad Atene."
-metaDescription: "Disturbo bipolare: diagnosi e cura delle fasi maniacali e depressive con stabilizzatori dell'umore e psicoterapia di supporto ad Atene."
+metaDescription: "Disturbo bipolare di tipo 1 e 2, ciclotimia (F34.0) e codice ICD-10 F31: sintomi di mania, ipomania e depressione, e cura. Psichiatra ad Atene."
 icd10: "F31"
 faqs:
   - question: "In cosa il disturbo bipolare differisce dalla depressione?"

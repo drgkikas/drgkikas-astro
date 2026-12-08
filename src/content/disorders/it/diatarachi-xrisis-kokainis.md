@@ -1,7 +1,8 @@
 ---
 title: "Disturbo da uso di cocaina e stimolanti"
+seoTitle: "Disturbo da uso di cocaina: diagnosi ICD-10 F14.1, F14.2"
 description: "L’uso di cocaina rappresenta un grave disturbo psichiatrico con una base neurobiologica. Lo psichiatra Paschalis Gkikas offre valutazione specialistica e trattamento ad Atene."
-metaDescription: "Disturbo da uso di cocaina: approccio psichiatrico integrato con psicoterapia, farmacoterapia e protocolli rTMS per la riduzione del craving ad Atene."
+metaDescription: "Cosa significa il codice ICD-10 F14: F14.1 uso dannoso, F14.2 sindrome di dipendenza da cocaina. Sintomi, astinenza e cura ad Atene."
 icd10: "F14.1, F14.2"
 faqs:
   - question: "Una persona può smettere la cocaina da sola?"
@@ -17,6 +18,8 @@ faqs:
 # Disturbo da uso di cocaina e stimolanti
 
 Il disturbo da uso di cocaina (ICD-10: F14.1, F14.2) non è una questione di volontà o debolezza morale. È una malattia cerebrale cronica e recidivante che rimodella i circuiti della ricompensa, del processo decisionale e del controllo degli impulsi. Lo psichiatra Paschalis Gkikas ha esperienza specialistica nella valutazione e nel trattamento dei disturbi da uso di sostanze, con un approccio integrato e non stigmatizzante.
+
+Nell’ICD-10, il codice F14 comprende i disturbi psichici e comportamentali dovuti all’uso di cocaina. F14.1 (uso dannoso) indica che l’uso ha già danneggiato la salute fisica o mentale, senza che siano soddisfatti i criteri di dipendenza. F14.2 (sindrome di dipendenza) indica un forte desiderio di consumo (craving), difficoltà a controllare l’uso e prosecuzione nonostante le conseguenze, spesso con tolleranza o sintomi di astinenza.
 
 ## Che cos’è il disturbo da uso di cocaina?
 

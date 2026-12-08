@@ -1,7 +1,8 @@
 ---
 title: "Disturbi psicotici: schizofrenia e psicosi"
+seoTitle: "Psicosi e schizofrenia: sintomi, cura e ICD-10 F20–F29"
 description: "I disturbi psicotici, inclusa la schizofrenia, possono essere condizioni ben gestibili con una significativa impronta neurobiologica. Lo psichiatra Paschalis Gkikas fornisce diagnosi e trattamento specialistici ad Atene."
-metaDescription: "Disturbi psicotici e schizofrenia: diagnosi precoce, farmacoterapia moderna e percorsi di riabilitazione psicosociale personalizzati ad Atene."
+metaDescription: "Schizofrenia (F20), disturbo schizotipico (F21) e psicosi NAS (F29): cosa significano i codici ICD-10, primi segnali, diagnosi e cura. Psichiatra ad Atene."
 icd10: "F20–F29"
 faqs:
   - question: "La schizofrenia è guaribile?"
@@ -22,10 +23,11 @@ La psicosi è uno stato in cui il cervello perde temporaneamente o persistenteme
 
 Nell’ICD-10, i disturbi psicotici rientrano nella categoria F20–F29 e comprendono:
 * **Schizofrenia (F20):** Il disturbo psicotico più caratteristico, con sintomi positivi, negativi e cognitivi
-* **Disturbo schizotipico (F21)**
+* **Disturbo schizotipico (F21):** Modalità insolite di pensiero, percezione e comportamento e difficoltà nelle relazioni strette, senza sintomi psicotici chiari e persistenti.
 * **Disturbo delirante (F22):** Deliri sistematizzati senza allucinazioni
 * **Disturbo psicotico acuto (F23):** Esordio improvviso, spesso dopo stress psicosociale
 * **Disturbo schizoaffettivo (F25):** Elementi psicotici e dell’umore presenti contemporaneamente
+* **Psicosi non organica non specificata – psicosi NAS (F29):** Si usa quando sono presenti sintomi psicotici ma le informazioni non bastano ancora per una diagnosi più specifica, spesso alla prima valutazione.
 * **Psicosi indotta da sostanze (F1x.5):** Cocaina, cannabis, amfetamine, alcol
 * **Psicosi da causa organica (F06.0–F06.2)**
 

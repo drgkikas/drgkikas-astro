@@ -1,7 +1,8 @@
 ---
 title: "Bipolar Disorder: Symptoms & Treatment"
+seoTitle: "Bipolar Disorder: Symptoms, Treatment & ICD-10 F31"
 description: "Bipolar disorder type I and type II, cyclothymia. A neurobiological approach, mood stabilizers, pharmacogenomics and rTMS by psychiatrist Paschalis Gkikas in Athens."
-metaDescription: "Bipolar disorder: diagnosis of mania and depression, tailored treatment with mood stabilizers, and long-term psychiatric management in Athens."
+metaDescription: "What ICD-10 code F31 covers: bipolar I and II, cyclothymia (F34.0), symptoms of mania, hypomania and depression, and treatment. Psychiatrist in Athens."
 icd10: "F31"
 faqs:
   - question: "How does bipolar disorder differ from depression?"

@@ -1,6 +1,8 @@
 ---
 title: "Anxiety Disorders: Symptoms & Treatment"
+seoTitle: "Anxiety Disorders: Symptoms, Treatment & ICD-10 F41"
 description: "Anxiety disorders: GAD, panic attacks, social anxiety and agoraphobia. A neurobiological approach, pharmacogenomics and rTMS by psychiatrist Paschalis Gkikas."
+metaDescription: "What ICD-10 codes F41.0 (panic), F41.1 (generalized anxiety) and F41.2 (mixed anxiety and depression) mean. Symptoms and treatment in Athens."
 icd10: "F40–F41"
 faqs:
   - question: "What is the difference between normal anxiety and an anxiety disorder?"
@@ -28,6 +30,7 @@ DSM-5 and ICD-10 (F40–F41) describe several distinct clinical entities that fa
 * **Social Anxiety Disorder (F40.1):** Persistent fear of social evaluation and exposure.
 * **Specific Phobias (F40.2):** Disproportionate fear of specific objects or situations.
 * **Agoraphobia (F40.0):** Fear of situations from which escape may be difficult — often following panic disorder.
+* **Mixed Anxiety and Depressive Disorder (F41.2):** Symptoms of both anxiety and depression are present, but neither is severe enough on its own to justify a separate diagnosis.
 
 ## Clinical presentation & symptoms
 

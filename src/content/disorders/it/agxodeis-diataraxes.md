@@ -1,6 +1,8 @@
 ---
 title: "Disturbi d’ansia: sintomi e trattamento"
+seoTitle: "Disturbi d’ansia: sintomi, cura e codici ICD-10 F41"
 description: "Disturbi d’ansia: GAD, attacchi di panico, ansia sociale e agorafobia. Approccio neurobiologico, farmacogenomica e rTMS con lo psichiatra Paschalis Gkikas."
+metaDescription: "Cosa significano i codici ICD-10 F41.0 (panico), F41.1 (ansia generalizzata) e F41.2 (disturbo ansioso-depressivo misto). Sintomi e cura ad Atene."
 icd10: "F40–F41"
 faqs:
   - question: "Qual è la differenza tra ansia normale e disturbo d’ansia?"
@@ -28,6 +30,7 @@ Il DSM-5 e l’ICD-10 (F40–F41) descrivono diverse entità cliniche distinte c
 * **Disturbo d’ansia sociale (F40.1):** Paura persistente del giudizio sociale e dell’esposizione.
 * **Fobie specifiche (F40.2):** Paura sproporzionata nei confronti di oggetti o situazioni specifiche.
 * **Agorafobia (F40.0):** Paura di situazioni da cui la fuga può essere difficile — spesso come conseguenza del disturbo di panico.
+* **Disturbo ansioso-depressivo misto (F41.2):** Sono presenti sintomi sia ansiosi sia depressivi, ma nessuno dei due è abbastanza grave da giustificare da solo una diagnosi separata.
 
 ## Quadro clinico e sintomi
 

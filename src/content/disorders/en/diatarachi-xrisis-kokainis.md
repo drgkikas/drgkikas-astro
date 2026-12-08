@@ -1,7 +1,8 @@
 ---
 title: "Cocaine and Stimulant Use Disorder"
+seoTitle: "Cocaine Use Disorder: Symptoms, Treatment & ICD-10 F14"
 description: "Cocaine use is a serious psychiatric disorder with a neurobiological basis. Psychiatrist Paschalis Gkikas provides specialized assessment and treatment in Athens."
-metaDescription: "Cocaine use disorder: psychiatric evaluation, evidence-based psychotherapy, and modern rTMS protocols for craving reduction in Athens, Greece."
+metaDescription: "What ICD-10 code F14 means: F14.1 harmful use and F14.2 cocaine dependence syndrome. Symptoms, withdrawal and treatment in Athens, Greece."
 icd10: "F14.1, F14.2"
 faqs:
   - question: "Can someone stop cocaine alone?"
@@ -16,7 +17,9 @@ faqs:
 
 # Cocaine and Stimulant Use Disorder
 
-Cocaine Use Disorder is not a matter of willpower or moral weakness. It is a chronic, relapsing brain disease that reshapes the circuits of reward, decision-making and impulse control. Psychiatrist Paschalis Gkikas has specialized experience in the assessment and treatment of substance use disorders, with an integrated and non-stigmatizing approach.
+Cocaine Use Disorder (ICD-10: F14.1, F14.2) is not a matter of willpower or moral weakness. It is a chronic, relapsing brain disease that reshapes the circuits of reward, decision-making and impulse control. Psychiatrist Paschalis Gkikas has specialized experience in the assessment and treatment of substance use disorders, with an integrated and non-stigmatizing approach.
+
+In ICD-10, code F14 covers mental and behavioural disorders due to use of cocaine. F14.1 (harmful use) means that use has already damaged physical or mental health, without meeting the criteria for dependence. F14.2 (dependence syndrome) means strong craving, difficulty controlling use and continued use despite harm, often with tolerance or withdrawal symptoms.
 
 ## What is Cocaine Use Disorder?
 

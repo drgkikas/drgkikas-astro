@@ -1,7 +1,8 @@
 ---
 title: "Psychotic Disorders: Schizophrenia & Psychosis"
+seoTitle: "Schizophrenia & Psychosis: Treatment & ICD-10 F20"
 description: "Psychotic disorders, including schizophrenia, can be well-managed conditions with a significant neurobiological footprint. Psychiatrist Paschalis Gkikas provides specialized diagnosis and treatment in Athens."
-metaDescription: "Psychotic disorders and schizophrenia: early recognition, differential diagnosis, modern pharmacotherapy, and psychosocial support in Athens."
+metaDescription: "What ICD-10 codes F20 (schizophrenia), F21 and F29 mean, early warning signs, diagnosis and treatment. English-speaking psychiatrist in Athens."
 icd10: "F20–F29"
 faqs:
   - question: "Is schizophrenia curable?"
@@ -22,10 +23,11 @@ Psychosis is a state in which the brain temporarily or persistently loses the ab
 
 In ICD-10, psychotic disorders fall under category F20–F29 and include:
 * **Schizophrenia (F20):** The most characteristic psychotic disorder, with positive, negative and cognitive symptoms
-* **Schizotypal disorder (F21)**
+* **Schizotypal disorder (F21):** Unusual thinking, perception and behaviour, and difficulty with close relationships, without clear and persistent psychotic symptoms.
 * **Delusional disorder (F22):** Systematized delusions without hallucinations
 * **Acute psychotic disorder (F23):** Sudden onset, often after psychosocial stress
 * **Schizoaffective disorder (F25):** Psychotic and mood features occurring together
+* **Unspecified nonorganic psychosis (F29):** Used when psychotic symptoms are present but the information is not yet enough for a more specific diagnosis, often at the first assessment.
 * **Substance-induced psychosis (F1x.5):** Cocaine, cannabis, amphetamines, alcohol
 * **Organic psychosis (F06.0–F06.2)**
 
