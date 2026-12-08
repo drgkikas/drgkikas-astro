@@ -12,7 +12,7 @@ La decisione di iniziare un trattamento di neuromodulazione, come rTMS or iTBS, 
 ## La procedura in sintesi: logistica
 
 - **Che cosa comprende la valutazione iniziale:** un colloquio psichiatrico e medico completo, della durata di circa 60 minuti. Registriamo la tua storia clinica, i trattamenti farmacologici già provati e valutiamo se la rTMS sia davvero una soluzione adatta e sicura per te. Non iniziamo mai le sedute senza certezza medica.
-- **Quante sedute sono solitamente necessarie:** a seconda della condizione, un protocollo può durare da 10 a 30 sedute. Di solito, 20–30 sedute per la depressione resistente al trattamento e 29 per il DOC/OCD.
+- **Quante sedute sono solitamente necessarie:** a seconda della condizione, un protocollo può durare circa 30 sedute. Di solito, 20–30 sedute per la depressione resistente al trattamento e 29 per il DOC/OCD.
 - **Quanto dura ogni seduta:** a seconda della tecnologia applicata, una seduta può durare da 3 minuti con i protocolli iTBS più recenti fino a 40 minuti con la rTMS classica a 10 Hz. Al termine, puoi tornare subito alle tue attività — puoi guidare e lavorare normalmente, senza alcuna anestesia.
 - **Quando si discutono costo e piano terapeutico:** il piano terapeutico esatto e il costo vengono spiegati dopo la valutazione iniziale, quando sappiamo con precisione che cosa richiede il tuo cervello.
 

@@ -11,7 +11,7 @@ The decision to start neuromodulation treatment, such as rTMS or iTBS, is an inv
 ## The process at a glance: logistics
 
 - **What the initial assessment includes:** A complete psychiatric and medical interview, lasting approximately 60 minutes. We record your history, the medication treatments you have tried, and assess whether rTMS is truly an appropriate and safe option for you. We never start sessions without medical certainty.
-- **How many sessions are usually needed:** Depending on the condition, a protocol may last from 10 to 30 sessions. Usually, 20–30 sessions are used for treatment-resistant depression and 29 for OCD.
+- **How many sessions are usually needed:** Depending on the condition, a protocol may last around 30 sessions. Usually, 20–30 sessions are used for treatment-resistant depression and 29 for OCD.
 - **How long each session lasts:** Depending on the technology applied, a session may last from 3 minutes with newer iTBS protocols to 40 minutes with classic 10 Hz rTMS. When the session ends, you return immediately to your activities — you can drive and work normally, without any anaesthesia.
 - **When the cost and plan are discussed:** The exact treatment plan and financial cost are explained after the initial assessment, when we know precisely what your brain needs.
 
