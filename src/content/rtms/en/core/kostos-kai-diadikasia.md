@@ -48,9 +48,9 @@ After taking the history, we dedicate time to measure your **Motor Threshold (rM
 
 ---
 
-## Why cost is not given as a generic number
+## Why we don't quote a total price in advance
 
-A generic price without clinical assessment would be medically inaccurate. The cost depends on whether the patient needs classic rTMS, iTBS, deep TMS, bilateral stimulation, an accelerated protocol, or maintenance sessions.
+The price per session is stable (usually €70), but the total depends on how many sessions are needed and whether the patient needs classic rTMS, iTBS, deep TMS, bilateral stimulation, an accelerated protocol, or maintenance sessions. A total quoted before a clinical assessment would be inaccurate.
 
 The aim is not to fit every patient into the same treatment format, but to create a clinically appropriate protocol based on diagnosis, safety, response, and treatment goals.
 

@@ -49,9 +49,9 @@ Dopo la raccolta dell'anamnesi, dedichiamo del tempo a misurare la tua **Soglia 
 
 ---
 
-## Perché il costo non viene indicato come numero generico
+## Perché non indichiamo un prezzo totale in anticipo
 
-Un prezzo generico senza valutazione clinica sarebbe medicalmente impreciso. Il costo dipende dal fatto che il paziente abbia bisogno di rTMS classica, iTBS, deep TMS, stimolazione bilaterale, protocollo accelerato o sedute di mantenimento.
+Il prezzo per seduta è stabile (di solito 70 €), ma il totale dipende da quante sedute sono necessarie e dal fatto che il paziente abbia bisogno di rTMS classica, iTBS, deep TMS, stimolazione bilaterale, protocollo accelerato o sedute di mantenimento. Un totale indicato prima della valutazione clinica sarebbe impreciso.
 
 L’obiettivo non è inserire ogni paziente nello stesso formato terapeutico, ma creare un protocollo clinicamente appropriato in base a diagnosi, sicurezza, risposta e obiettivi terapeutici.
 
