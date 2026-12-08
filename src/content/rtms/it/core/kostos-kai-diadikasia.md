@@ -7,6 +7,12 @@ order: 30
 
 La decisione di iniziare un trattamento di neuromodulazione, come rTMS or iTBS, è un investimento nella propria salute. L’obiettivo di questa pagina è offrire fin dall’inizio una visione completa e trasparente dei passaggi pratici, del tempo necessario e del modo in cui viene definito il costo — senza gergo medico né “pacchetti” poco chiari.
 
+### Quanto costa la rTMS?
+Presso il nostro studio a Syntagma, ogni seduta di rTMS costa di solito 70 €. La prima visita, che comprende la valutazione psichiatrica e la misurazione della soglia motoria, costa 100 € e viene detratta dal costo totale se si inizia il trattamento.
+
+### Quante sedute di rTMS sono necessarie?
+Di solito circa 30, spesso 5 giorni a settimana. Il numero viene definito in modo personalizzato, a seconda dell'indicazione e del protocollo. Il costo finale dipende dal protocollo scelto (rTMS o iTBS) e dall'indicazione, e viene illustrato nel dettaglio dopo la valutazione psichiatrica iniziale.
+
 ---
 
 ## La procedura in sintesi: logistica
