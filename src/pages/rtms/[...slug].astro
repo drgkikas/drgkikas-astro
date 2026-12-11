@@ -54,7 +54,7 @@ const rtmsGraph: any[] = [
   {
     "@type": ["MedicalTherapy", "MedicalProcedure"],
     "@id": `${canonicalURL}#procedure`,
-    "name": entry.data.title,
+    "name": isServicePage ? "rTMS - Διακρανιακός μαγνητικός ερεθισμός" : entry.data.title,
     "description": entry.data.description,
     "howPerformed": "Διακρανιακός Μαγνητικός Ερεθισμός (rTMS)",
     "bodyLocation": "DLPFC (Ραχιοπλάγιος Προμετωπιαίος Φλοιός)",

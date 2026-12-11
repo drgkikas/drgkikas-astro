@@ -49,7 +49,7 @@ const rtmsGraph: any[] = [
   {
     "@type": ["MedicalTherapy", "MedicalProcedure"],
     "@id": `${canonicalURL}#procedure`,
-    "name": entry.data.title,
+    "name": isServicePage ? "rTMS - Repetitive transcranial magnetic stimulation" : entry.data.title,
     "description": entry.data.description,
     "howPerformed": "Repetitive Transcranial Magnetic Stimulation (rTMS)",
     "bodyLocation": "DLPFC (Dorsolateral Prefrontal Cortex)",

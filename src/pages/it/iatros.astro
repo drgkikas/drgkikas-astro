@@ -13,6 +13,10 @@ const schemaBundle = JSON.stringify({
       "@type": ["Person", "Physician"],
       "@id": "https://drgkikas.com/#physician",
       "name": "Paschalis Gkikas",
+      "givenName": "Paschalis",
+      "familyName": "Gkikas",
+      "alternateName": ["Πασχάλης Γκίκας", "Dr. Paschalis Gkikas", "Dr Gkikas"],
+      "disambiguatingDescription": "Psichiatra e psicoterapeuta ad Atene, con studio privato vicino a Syntagma. Specializzazione: rTMS e farmacogenomica.",
       "jobTitle": "Psichiatra - Psicoterapeuta",
       "worksFor": {
         "@id": "https://drgkikas.com/#clinic"
@@ -22,7 +26,9 @@ const schemaBundle = JSON.stringify({
         { "@type": "CollegeOrUniversity", "name": "Harvard University" },
         { "@type": "Organization", "name": "Academy of Brain Stimulation" }
       ],
-      "medicalSpecialty": "Psychiatry",
+      "medicalSpecialty": "https://schema.org/Psychiatric",
+      "knowsLanguage": ["el", "en", "it"],
+      "sameAs": ["https://www.linkedin.com/in/paschalisgkikas/"],
       "url": "https://drgkikas.com/it/iatros",
       "image": "https://drgkikas.com/images/iatros-profile.png",
       "telephone": "+302118500016",

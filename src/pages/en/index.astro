@@ -11,11 +11,17 @@ const schemaBundle = JSON.stringify({
       "@type": ["Person", "Physician"],
       "@id": "https://drgkikas.com/#physician",
       "name": "Paschalis Gkikas",
+      "givenName": "Paschalis",
+      "familyName": "Gkikas",
+      "alternateName": ["Πασχάλης Γκίκας", "Dr. Paschalis Gkikas", "Dr Gkikas"],
+      "disambiguatingDescription": "Psychiatrist and psychotherapist in Athens, with a private practice near Syntagma. Specialization: rTMS and pharmacogenomics.",
       "jobTitle": "Psychiatrist - Psychotherapist",
-      "medicalSpecialty": "Psychiatry",
+      "medicalSpecialty": "https://schema.org/Psychiatric",
+      "knowsLanguage": ["el", "en", "it"],
       "url": "https://drgkikas.com/iatros",
       "image": "https://drgkikas.com/images/iatros-profile.png",
       "telephone": "+302118500016",
+      "sameAs": ["https://www.linkedin.com/in/paschalisgkikas/"],
       "worksFor": { "@id": "https://drgkikas.com/#clinic" }
     },
     {
@@ -34,13 +40,15 @@ const schemaBundle = JSON.stringify({
         "addressCountry": "GR"
       },
       "telephone": "+302118500016",
-      "medicalSpecialty": "Psychiatry"
+      "medicalSpecialty": "https://schema.org/Psychiatric"
     },
     {
       "@type": "WebSite",
       "@id": "https://drgkikas.com/#website",
       "url": "https://drgkikas.com",
-      "name": "Dr. Paschalis Gkikas - Psychiatrist",
+      "name": "Δρ. Πασχάλης Γκίκας - Ψυχίατρος",
+      "alternateName": ["Dr. Paschalis Gkikas - Psychiatrist", "Dr. Paschalis Gkikas - Psichiatra"],
+      "inLanguage": ["el", "en", "it"],
       "publisher": { "@id": "https://drgkikas.com/#physician" }
     },
     {
