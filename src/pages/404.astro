@@ -1,0 +1,36 @@
+---
+export const prerender = true;
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/UI/Header.astro';
+import Footer from '../components/UI/Footer.astro';
+---
+
+<Layout
+  title="Η σελίδα δεν βρέθηκε | Πασχάλης Γκίκας"
+  description="Η σελίδα που αναζητάτε δεν υπάρχει ή έχει μετακινηθεί."
+>
+  <Header />
+
+  <main class="pt-32 pb-24 bg-slate-50 min-h-screen">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-sm font-semibold text-blue-700 tracking-wide mb-4">404</p>
+      <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Η σελίδα δεν βρέθηκε</h1>
+      <p class="text-lg text-slate-600 mb-10">
+        Η σελίδα που αναζητάτε δεν υπάρχει ή έχει μετακινηθεί.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-4 mb-12">
+        <a href="/" class="px-6 py-3 rounded-xl bg-blue-700 text-white font-semibold hover:bg-blue-800 transition-colors">Αρχική σελίδα</a>
+        <a href="/ypiresies" class="px-6 py-3 rounded-xl bg-white border border-slate-200 text-slate-800 font-semibold hover:border-blue-400 transition-colors">Υπηρεσίες</a>
+        <a href="/epikoinonia" class="px-6 py-3 rounded-xl bg-white border border-slate-200 text-slate-800 font-semibold hover:border-blue-400 transition-colors">Επικοινωνία</a>
+      </div>
+
+      <p class="text-sm text-slate-500">
+        Page not found — <a href="/en" class="text-blue-700 hover:underline">English</a>
+        · Pagina non trovata — <a href="/it" class="text-blue-700 hover:underline">Italiano</a>
+      </p>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>
