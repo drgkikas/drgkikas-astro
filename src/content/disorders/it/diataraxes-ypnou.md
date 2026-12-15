@@ -13,8 +13,6 @@ faqs:
     answer: "Per la classica insonnia cronica, la diagnosi è clinica. La polisonnografia è indicata soprattutto quando si sospettano apnea del sonno, narcolessia, REM sleep behavior disorder o ipersonnia non chiarita."
 ---
 
-# Disturbi del sonno: insonnia, apnea del sonno e trattamento
-
 Il sonno non è un lusso — è una necessità biologica. Quando viene disturbato cronicamente, le conseguenze vanno molto oltre la stanchezza: vengono compromesse la funzione cognitiva, l’immunità, la salute cardiovascolare e l’equilibrio mentale. Paschalis Gkikas è specializzato in Medicina del Sonno e nella gestione di casi complessi che combinano patologia psichiatrica e disturbi del sonno.
 
 ## Che cosa sono i disturbi del sonno?

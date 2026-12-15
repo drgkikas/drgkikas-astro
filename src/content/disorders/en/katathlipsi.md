@@ -15,8 +15,6 @@ faqs:
     answer: "Depression can be recurrent (ICD-10 F33). Proper follow-up and preventive use of psychoeducation or maintenance rTMS sessions can significantly reduce this risk."
 ---
 
-# Depression (MDD)
-
 Major Depressive Disorder (MDD) is not simply a prolonged period of low mood. It is a serious neurophysiological disorder which, on neuroimaging and clinical models, is associated with underactivity of specific cortical networks — such as the left dorsolateral prefrontal cortex (DLPFC) — and hyperactivation of subcortical structures, such as the amygdala.
 
 At Smart CNS Center, treatment of depression is not based on the traditional “trial-and-error” use of parts of the pharmacological arsenal. We work in a structured way through lines of treatment, integrating precision psychiatry.

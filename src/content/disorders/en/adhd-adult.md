@@ -11,8 +11,6 @@ faqs:
     answer: "Not necessarily. The decision is shared and is based on the degree of difficulty experienced in daily life."
 ---
 
-# Adult ADHD
-
 Adult ADHD is not a lack of willpower, but a neurodevelopmental condition. Learn how it affects executive functions and why accurate clinical diagnosis matters.
 
 ## Beyond the stereotype: the neurobiology of ADHD

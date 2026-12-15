@@ -12,8 +12,6 @@ faqs:
     answer: "Non necessariamente. La decisione è condivisa e si basa sul livello di difficoltà nella vita quotidiana."
 ---
 
-# ADHD negli adulti
-
 L’ADHD negli adulti non è mancanza di volontà, ma una condizione del neurosviluppo. Scopri come influisce sulle funzioni esecutive e perché una diagnosi clinica accurata è importante.
 
 ## Oltre lo stereotipo: la neurobiologia dell’ADHD

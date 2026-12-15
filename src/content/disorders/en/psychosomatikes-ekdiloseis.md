@@ -14,8 +14,6 @@ faqs:
     answer: "Often both. The psychiatrist assesses and manages the pharmacological dimension and coexisting psychiatric disorders. The psychologist undertakes the psychotherapeutic intervention."
 ---
 
-# Psychosomatic Manifestations: When the Mind Speaks Through the Body
-
 Pain that is not explained by tests. Fatigue that does not improve with rest. Gastrointestinal symptoms without an organic cause. Psychosomatic manifestations (ICD-10: F45) are among the most underdiagnosed and least understood groups in modern medicine. They do not mean that the patient is “imagining” symptoms — they mean that psychological distress is expressed in the body through biologically measurable mechanisms.
 
 ## What are psychosomatic manifestations?

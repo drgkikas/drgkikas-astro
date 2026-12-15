@@ -15,8 +15,6 @@ faqs:
     answer: "Symptoms remit when menstrual cycles stop. However, the perimenopausal period — with intense hormonal fluctuations — can temporarily worsen symptoms before they stop definitively."
 ---
 
-# PMDD — Premenstrual Dysphoric Disorder
-
 PMDD is not “bad mood before the period”. It is a clinically recognized neurobiological condition that seriously affects quality of life, relationships and occupational functioning at regular intervals every month — and it can be treated effectively.
 
 ## What is PMDD?

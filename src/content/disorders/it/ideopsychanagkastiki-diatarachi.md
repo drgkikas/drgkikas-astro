@@ -14,8 +14,6 @@ faqs:
     answer: "I dati clinici sono positivi, soprattutto nei casi resistenti. La Deep TMS ha ricevuto approvazione FDA per l’OCD. Paschalis Gkikas valuta individualmente se rappresenta il passo clinico successivo più appropriato per ciascun paziente."
 ---
 
-# Disturbo ossessivo-compulsivo (OCD)
-
 Il disturbo ossessivo-compulsivo è molto più di un’abitudine alla pulizia o all’ordine. È una condizione neuropsichiatrica debilitante che intrappola il paziente in cicli incessanti di ossessioni e comportamenti compulsivi — con gravi effetti sul funzionamento quotidiano.
 
 ## Che cos’è il disturbo ossessivo-compulsivo?

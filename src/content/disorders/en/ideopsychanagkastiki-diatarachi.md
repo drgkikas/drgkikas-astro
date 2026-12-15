@@ -14,8 +14,6 @@ faqs:
     answer: "Clinical data are positive, particularly for resistant cases. Deep TMS has received FDA approval for OCD. Paschalis Gkikas assesses individually whether it is an appropriate next clinical step for each patient."
 ---
 
-# Obsessive-Compulsive Disorder (OCD)
-
 Obsessive-Compulsive Disorder is much more than a habit of cleaning or orderliness. It is a debilitating neuropsychiatric condition that traps the patient in relentless cycles of obsessions and compulsive behaviors — with serious effects on daily functioning.
 
 ## What is Obsessive-Compulsive Disorder?

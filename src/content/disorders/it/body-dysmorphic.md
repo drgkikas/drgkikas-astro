@@ -6,8 +6,6 @@ icd10: "F45.2"
 faqs: []
 ---
 
-# Complesso di Tersite — Disturbo da dismorfismo corporeo
-
 Il disturbo da dismorfismo corporeo (BDD) è una preoccupazione intensa e compulsiva per “difetti” fisici immaginari o minimamente visibili. Scopri come la psichiatria moderna tratta questo disturbo debilitante.
 
 ## Che cos’è il “Complesso di Tersite”?

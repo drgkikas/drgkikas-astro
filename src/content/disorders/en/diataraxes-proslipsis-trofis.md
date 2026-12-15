@@ -14,8 +14,6 @@ faqs:
     answer: "When there are serious physical complications, such as BMI below 15, cardiac arrhythmias, electrolyte crises, or suicidal ideation. The decision for hospitalization is always individualized."
 ---
 
-# Eating Disorders — Anorexia, Bulimia
-
 Eating disorders are not a lifestyle choice or a matter of “willpower”. They are serious psychiatric conditions with among the highest mortality rates of all mental health disorders. Early recognition and personalized treatment can radically change the outcome.
 
 ## What are eating disorders?

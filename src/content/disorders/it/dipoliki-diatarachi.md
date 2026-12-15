@@ -15,8 +15,6 @@ faqs:
     answer: "Il contributo genetico è tra i più forti in psichiatria. Il rischio in un parente di primo grado di un paziente arriva al 10–15%. Questo non significa esordio inevitabile — i fattori ambientali svolgono un ruolo importante nell’espressione della malattia."
 ---
 
-# Disturbo bipolare: sintomi e trattamento
-
 Il disturbo bipolare è una condizione psichiatrica cronica caratterizzata da alternanza tra fasi di elevazione dell’umore ed episodi depressivi. Viene spesso frainteso come semplici “sbalzi d’umore” — in realtà è una delle condizioni psichiatriche più complesse dal punto di vista diagnostico e terapeutico.
 
 ## Che cos’è il disturbo bipolare?

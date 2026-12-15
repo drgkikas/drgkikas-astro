@@ -14,8 +14,6 @@ faqs:
     answer: "Quando la dimenticanza interferisce con le responsabilità professionali o quotidiane, quando ci si ripete nelle stesse conversazioni, oppure quando persone vicine notano cambiamenti nel comportamento o nella personalità. Una valutazione precoce apre finestre terapeutiche."
 ---
 
-# Demenza e disturbi della memoria (Alzheimer, MCI)
-
 Demenza, malattia di Alzheimer e decadimento cognitivo lieve (MCI): diagnosi, neurobiologia e opzioni terapeutiche moderne con lo psichiatra Paschalis Gkikas ad Atene.
 
 ## Che cos’è la demenza?

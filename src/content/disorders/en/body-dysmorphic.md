@@ -6,8 +6,6 @@ icd10: "F45.2"
 faqs: []
 ---
 
-# Thersites Complex — Body Dysmorphic Disorder
-
 Body Dysmorphic Disorder (BDD) is an intense, compulsive preoccupation with imagined or minimally visible physical “defects”. Learn how modern psychiatry treats this debilitating disorder.
 
 ## What is “Thersites Complex”?

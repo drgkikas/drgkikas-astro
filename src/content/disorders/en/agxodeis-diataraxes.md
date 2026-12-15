@@ -15,8 +15,6 @@ faqs:
     answer: "Clinical data show a significant reduction in anxiety symptoms with rTMS, particularly as part of combined treatment in resistant cases. The physician assesses case by case whether it is an indicated option."
 ---
 
-# Anxiety Disorders: Symptoms & Treatment
-
 Anxiety disorders: GAD, panic attacks, social anxiety and agoraphobia. A neurobiological approach, pharmacogenomics and rTMS by psychiatrist Paschalis Gkikas.
 
 ## What are anxiety disorders?

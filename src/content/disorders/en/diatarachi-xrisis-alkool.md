@@ -14,8 +14,6 @@ faqs:
     answer: "Emerging research data suggest that neuromodulation with rTMS over the prefrontal cortex may reduce craving and improve self-control. Paschalis Gkikas assesses suitability individually in selected cases."
 ---
 
-# Alcohol Use Disorder: Dependence & Discontinuation
-
 Alcohol is the legal, socially accepted substance with the greatest global disease burden among addictive substances. Alcohol Use Disorder is not a “lack of willpower” — it is a chronic neurobiological condition with proven effective treatments.
 
 ## What is Alcohol Use Disorder?

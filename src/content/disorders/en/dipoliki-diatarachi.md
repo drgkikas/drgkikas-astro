@@ -15,8 +15,6 @@ faqs:
     answer: "The genetic contribution is among the strongest in psychiatry. The risk in a first-degree relative of a patient reaches 10–15%. This does not mean inevitable onset — environmental factors play an important role in illness expression."
 ---
 
-# Bipolar Disorder: Symptoms & Treatment
-
 Bipolar disorder is a chronic psychiatric condition characterized by shifts between elevated mood states and depressive episodes. It is often misunderstood as simple “mood swings” — in reality, it is one of the most diagnostically and therapeutically demanding psychiatric conditions.
 
 ## What is bipolar disorder?

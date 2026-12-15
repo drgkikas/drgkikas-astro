@@ -14,8 +14,6 @@ faqs:
     answer: "Dati di ricerca emergenti suggeriscono che la neuromodulazione con rTMS sulla corteccia prefrontale può ridurre il craving e migliorare l’autocontrollo. Paschalis Gkikas valuta l’idoneità in modo individuale nei casi selezionati."
 ---
 
-# Disturbo da uso di alcol: dipendenza e sospensione
-
 L’alcol è la sostanza legale e socialmente accettata con il maggiore carico globale di malattia tra le sostanze che possono creare dipendenza. Il disturbo da uso di alcol non è una “mancanza di volontà” — è una condizione neurobiologica cronica con trattamenti di efficacia dimostrata.
 
 ## Che cos’è il disturbo da uso di alcol?

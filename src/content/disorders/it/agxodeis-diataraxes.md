@@ -15,8 +15,6 @@ faqs:
     answer: "I dati clinici mostrano una riduzione significativa dei sintomi ansiosi con la rTMS, soprattutto come parte di un trattamento combinato nei casi resistenti. Il medico valuta caso per caso se rappresenta un’opzione indicata."
 ---
 
-# Disturbi d’ansia: sintomi e trattamento
-
 Disturbi d’ansia: GAD, attacchi di panico, ansia sociale e agorafobia. Approccio neurobiologico, farmacogenomica e rTMS con lo psichiatra Paschalis Gkikas.
 
 ## Che cosa sono i disturbi d’ansia?

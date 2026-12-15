@@ -14,8 +14,6 @@ faqs:
     answer: "Spesso di entrambi. Lo psichiatra valuta e gestisce la dimensione farmacologica e i disturbi psichiatrici coesistenti. Lo psicologo svolge l’intervento psicoterapeutico."
 ---
 
-# Manifestazioni psicosomatiche: quando la mente parla attraverso il corpo
-
 Dolore che non viene spiegato dagli esami. Stanchezza che non migliora con il riposo. Disturbi gastrointestinali senza causa organica. Le manifestazioni psicosomatiche (ICD-10: F45) sono tra i gruppi più sottodiagnosticati e meno compresi nella medicina moderna. Non significano che il paziente “si immagina” i sintomi — significano che la sofferenza psicologica si esprime nel corpo attraverso meccanismi biologicamente misurabili.
 
 ## Che cosa sono le manifestazioni psicosomatiche?

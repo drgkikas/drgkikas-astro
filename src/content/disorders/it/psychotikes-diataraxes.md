@@ -15,8 +15,6 @@ faqs:
     answer: "Sì. Cannabis ad alto contenuto di THC, cocaina, amfetamine e alcol possono indurre episodi psicotici — soprattutto in persone geneticamente vulnerabili."
 ---
 
-# Disturbi psicotici: schizofrenia e psicosi
-
 La psicosi è uno stato in cui il cervello perde temporaneamente o persistentemente la capacità di distinguere tra esperienza interna e realtà esterna. Non è doppia personalità e non significa “persone pericolose” — è una condizione neurobiologica con un quadro clinico riconoscibile, un’eziopatogenesi comprensibile e trattamenti efficaci.
 
 ## Che cosa sono i disturbi psicotici?

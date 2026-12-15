@@ -14,8 +14,6 @@ faqs:
     answer: "When forgetfulness affects professional or daily responsibilities, when you repeat yourself in the same conversations, or when people close to you notice changes in your behavior or personality. Early assessment opens therapeutic windows."
 ---
 
-# Dementia & Memory Disorders (Alzheimer’s disease, MCI)
-
 Dementia, Alzheimer’s disease and Mild Cognitive Impairment (MCI): diagnosis, neurobiology and modern treatment options by psychiatrist Paschalis Gkikas in Athens.
 
 ## What is dementia?

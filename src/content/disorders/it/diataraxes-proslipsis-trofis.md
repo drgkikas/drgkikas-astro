@@ -14,8 +14,6 @@ faqs:
     answer: "Quando sono presenti gravi complicanze fisiche, come BMI inferiore a 15, aritmie cardiache, crisi elettrolitiche, oppure ideazione suicidaria. La decisione di ospedalizzazione è sempre individualizzata."
 ---
 
-# Disturbi del comportamento alimentare — anoressia, bulimia
-
 I disturbi del comportamento alimentare non sono una scelta di stile di vita né una questione di “volontà”. Sono gravi condizioni psichiatriche con tra i più alti tassi di mortalità tra tutti i disturbi della salute mentale. Il riconoscimento precoce e il trattamento personalizzato possono modificare radicalmente l’esito.
 
 ## Che cosa sono i disturbi del comportamento alimentare?

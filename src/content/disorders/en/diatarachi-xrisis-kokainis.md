@@ -15,8 +15,6 @@ faqs:
     answer: "Coexisting bipolar disorder, ADHD or depression is common. Treatment must address both disorders simultaneously — treating only one of them increases relapse risk."
 ---
 
-# Cocaine and Stimulant Use Disorder
-
 Cocaine Use Disorder (ICD-10: F14.1, F14.2) is not a matter of willpower or moral weakness. It is a chronic, relapsing brain disease that reshapes the circuits of reward, decision-making and impulse control. Psychiatrist Paschalis Gkikas has specialized experience in the assessment and treatment of substance use disorders, with an integrated and non-stigmatizing approach.
 
 In ICD-10, code F14 covers mental and behavioural disorders due to use of cocaine. F14.1 (harmful use) means that use has already damaged physical or mental health, without meeting the criteria for dependence. F14.2 (dependence syndrome) means strong craving, difficulty controlling use and continued use despite harm, often with tolerance or withdrawal symptoms.

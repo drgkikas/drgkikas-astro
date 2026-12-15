@@ -16,8 +16,6 @@ faqs:
     answer: "La depressione può essere ricorrente (ICD-10 F33). Un follow-up adeguato e l’uso preventivo della psicoeducazione o di sedute di mantenimento rTMS possono ridurre significativamente questo rischio."
 ---
 
-# Depressione (MDD)
-
 Il disturbo depressivo maggiore (Major Depressive Disorder / MDD) non è semplicemente un periodo prolungato di cattivo umore. È un grave disturbo neurofisiologico che, nei modelli clinici e di neuroimaging, è associato a ipofunzione di specifiche reti corticali — come la corteccia prefrontale dorsolaterale sinistra (DLPFC) — e a iperattivazione di strutture sottocorticali, come l’amigdala.
 
 Presso Smart CNS Center, il trattamento della depressione non si basa sul tradizionale “tentativo ed errore” con parti dell’arsenale farmacologico. Lavoriamo in modo strutturato attraverso linee di trattamento, integrando la psichiatria di precisione.

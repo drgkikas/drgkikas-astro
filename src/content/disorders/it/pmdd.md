@@ -15,8 +15,6 @@ faqs:
     answer: "I sintomi regrediscono con la cessazione dei cicli mestruali. Tuttavia, il periodo perimenopausale — con intense fluttuazioni ormonali — può peggiorare temporaneamente i sintomi prima della loro cessazione definitiva."
 ---
 
-# PMDD — Disturbo disforico premestruale
-
 La PMDD non è “cattivo umore prima del ciclo”. È una condizione neurobiologica clinicamente riconosciuta che compromette seriamente qualità di vita, relazioni e funzionamento lavorativo a intervalli regolari ogni mese — e può essere trattata efficacemente.
 
 ## Che cos’è la PMDD?

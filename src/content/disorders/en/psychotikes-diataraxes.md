@@ -15,8 +15,6 @@ faqs:
     answer: "Yes. Cannabis with high THC content, cocaine, amphetamines and alcohol can induce psychotic episodes — especially in genetically vulnerable individuals."
 ---
 
-# Psychotic Disorders: Schizophrenia & Psychosis
-
 Psychosis is a state in which the brain temporarily or persistently loses the ability to distinguish internal experience from external reality. It is not split personality and it does not mean “dangerous people” — it is a neurobiological condition with a recognizable clinical picture, understandable etiopathogenesis and effective treatments.
 
 ## What are psychotic disorders?

@@ -13,8 +13,6 @@ faqs:
     answer: "For classic chronic insomnia, diagnosis is clinical. Polysomnography is mainly indicated when sleep apnea, narcolepsy, REM sleep behavior disorder or unexplained hypersomnia is suspected."
 ---
 
-# Sleep Disorders: Insomnia, Sleep Apnea and Treatment
-
 Sleep is not a luxury — it is a biological necessity. When it is chronically disrupted, the consequences extend far beyond fatigue: cognitive function, immunity, cardiovascular health and mental balance are affected. Paschalis Gkikas specializes in Sleep Medicine and in the management of complex cases that combine psychiatric and sleep-related pathology.
 
 ## What are sleep disorders?

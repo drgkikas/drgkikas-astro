@@ -15,8 +15,6 @@ faqs:
     answer: "La coesistenza di disturbo bipolare, ADHD o depressione è frequente. Il trattamento deve affrontare entrambe le condizioni contemporaneamente — trattarne solo una aumenta il rischio di ricaduta."
 ---
 
-# Disturbo da uso di cocaina e stimolanti
-
 Il disturbo da uso di cocaina (ICD-10: F14.1, F14.2) non è una questione di volontà o debolezza morale. È una malattia cerebrale cronica e recidivante che rimodella i circuiti della ricompensa, del processo decisionale e del controllo degli impulsi. Lo psichiatra Paschalis Gkikas ha esperienza specialistica nella valutazione e nel trattamento dei disturbi da uso di sostanze, con un approccio integrato e non stigmatizzante.
 
 Nell’ICD-10, il codice F14 comprende i disturbi psichici e comportamentali dovuti all’uso di cocaina. F14.1 (uso dannoso) indica che l’uso ha già danneggiato la salute fisica o mentale, senza che siano soddisfatti i criteri di dipendenza. F14.2 (sindrome di dipendenza) indica un forte desiderio di consumo (craving), difficoltà a controllare l’uso e prosecuzione nonostante le conseguenze, spesso con tolleranza o sintomi di astinenza.
