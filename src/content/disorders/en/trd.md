@@ -137,7 +137,7 @@ These results apply to non-psychotic TRD and do not automatically generalize to 
 
 In Greece, modern pharmacotherapy, precision [pharmacogenomics (PGx)](/en/ypiresies/pgx), psychotherapy, and [rTMS](/en/rtms) are fully available in outpatient specialist centers. Esketamine (Spravato) is authorized on the Greek market with specific high-cost EOPYY committee pre-authorization requirements [[15]](#ref-15).
 
-At **Smart CNS Center** (Syntagma, Athens, Greece), we offer comprehensive evaluations for Treatment-Resistant Depression combining advanced rTMS (including FDA-cleared accelerated protocols [[16]](#ref-16)), DNA pharmacogenomics, medication review, and evidence-based psychotherapy. → [Book an Appointment](/en/epikoinonia)
+At **Smart CNS Center** (Syntagma, Athens, Greece), we offer comprehensive evaluations for Treatment-Resistant Depression combining advanced rTMS (including FDA-cleared accelerated protocols [[16]](#ref-16)), DNA pharmacogenomics, medication review, and evidence-based psychotherapy. → [Book an Appointment](https://wa.me/302118500016?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment.)
 
 ---
 

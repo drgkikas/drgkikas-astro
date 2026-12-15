@@ -16,7 +16,7 @@ schema: |
       "@type": "MedicalWebPage",
       "name": "rTMS σε ημέρες αντί για εβδομάδες; Τι αλλάζει με το accelerated TMS",
       "description": "Η νέα FDA clearance της MagVenture για accelerated TMS φέρνει στο προσκήνιο πιο ευέλικτα πρωτόκολλα rTMS για την κατάθλιψη, με περισσότερες συνεδρίες την ημέρα και λιγότερες ημέρες θεραπείας.",
-      "url": "https://drgkikas.com/arthra-blog/aTMS",
+      "url": "https://drgkikas.com/arthra-blog/atms",
       "author": {
         "@type": "Physician",
         "name": "Πασχάλης Γκίκας",
