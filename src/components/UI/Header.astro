@@ -35,7 +35,22 @@ const t = {
     trd: "Ανθεκτική Κατάθλιψη (TRD)",
     core_info: "Βασικές Πληροφορίες",
     mechanism: "Πώς Λειτουργεί",
-    mpns: "mPNS (Πόνος)"
+    mpns: "mPNS (Πόνος)",
+    anxiety_disorders: "Αγχώδεις Διαταραχές",
+    disorder_trd: "Ανθεκτική Κατάθλιψη (TRD)",
+    adhd_adult: "ΔΕΠΥ Ενηλίκων",
+    dementia_memory: "Άνοιες & Διαταραχές Μνήμης",
+    bipolar_disorder: "Διπολική Διαταραχή",
+    disorder_ocd: "Ιδεοψυχαναγκαστική (OCD)",
+    eating_disorders: "Διαταραχές Πρόσληψης Τροφής",
+    sleep_disorders: "Διαταραχές Ύπνου",
+    pmdd: "PMDD",
+    body_dysmorphic: "Σύμπλεγμα Θερσίτη (BDD)",
+    alcohol_use_disorder: "Διαταραχή Χρήσης Αλκοόλ",
+    cocaine_use_disorder: "Διαταραχή Χρήσης Κοκαΐνης",
+    psychosomatic_manifestations: "Ψυχοσωματικές Εκδηλώσεις",
+    psychotic_disorders: "Ψυχωτικές Διαταραχές",
+    all_disorders: "Όλες οι Διαταραχές →"
   },
   en: {
     home: "Home",
@@ -69,7 +84,22 @@ const t = {
     trd: "Resistant Depression (TRD)",
     core_info: "Core Information",
     mechanism: "How it works",
-    mpns: "mPNS (Pain)"
+    mpns: "mPNS (Pain)",
+    anxiety_disorders: "Anxiety Disorders",
+    disorder_trd: "Treatment-Resistant Depression (TRD)",
+    adhd_adult: "Adult ADHD",
+    dementia_memory: "Dementia & Memory",
+    bipolar_disorder: "Bipolar Disorder",
+    disorder_ocd: "OCD",
+    eating_disorders: "Eating Disorders",
+    sleep_disorders: "Sleep Disorders",
+    pmdd: "PMDD",
+    body_dysmorphic: "Body Dysmorphic (BDD)",
+    alcohol_use_disorder: "Alcohol Use Disorder",
+    cocaine_use_disorder: "Cocaine Use Disorder",
+    psychosomatic_manifestations: "Psychosomatic Manifestations",
+    psychotic_disorders: "Psychotic Disorders",
+    all_disorders: "All Disorders →"
   },
   it: {
     home: "Home",
@@ -103,7 +133,22 @@ const t = {
     trd: "Depressione Resistente (TRD)",
     core_info: "Informazioni di Base",
     mechanism: "Come funziona",
-    mpns: "mPNS (Dolore)"
+    mpns: "mPNS (Dolore)",
+    anxiety_disorders: "Disturbi d’ansia",
+    disorder_trd: "Depressione resistente (TRD)",
+    adhd_adult: "ADHD negli adulti",
+    dementia_memory: "Demenza e disturbi della memoria",
+    bipolar_disorder: "Disturbo bipolare",
+    disorder_ocd: "Disturbo ossessivo-compulsivo (DOC)",
+    eating_disorders: "Disturbi del comportamento alimentare",
+    sleep_disorders: "Disturbi del sonno",
+    pmdd: "Disturbo disforico premestruale (PMDD)",
+    body_dysmorphic: "Disturbo da dismorfismo corporeo (BDD)",
+    alcohol_use_disorder: "Disturbo da uso di alcol",
+    cocaine_use_disorder: "Disturbo da uso di cocaina",
+    psychosomatic_manifestations: "Manifestazioni psicosomatiche",
+    psychotic_disorders: "Disturbi psicotici",
+    all_disorders: "Tutti i disturbi →"
   }
 };
 
@@ -160,21 +205,21 @@ const labels = t[currentLocale] || t.el;
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </a>
           <div class="absolute top-full left-0 w-72 bg-white shadow-xl rounded-xl border border-slate-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left -translate-y-2 group-hover:translate-y-0 p-2 z-50 max-h-[70vh] overflow-y-auto">
-            <a href={langPrefix + "/diataraxes/agxodeis-diataraxes"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Αγχώδεις Διαταραχές' : 'Anxiety Disorders'}</a>
-            <a href={langPrefix + "/diataraxes/trd"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'it' ? 'Depressione Resistente (TRD)' : (currentLocale === 'en' ? 'Treatment-Resistant Depression (TRD)' : 'Ανθεκτική Κατάθλιψη (TRD)')}</a>
-            <a href={langPrefix + "/diataraxes/adhd-adult"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'ΔΕΠΥ Ενηλίκων' : 'Adult ADHD'}</a>
-            <a href={langPrefix + "/diataraxes/anoies-diataraxes-mnimis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Άνοιες & Διαταραχές Μνήμης' : 'Dementia & Memory'}</a>
-            <a href={langPrefix + "/diataraxes/dipoliki-diatarachi"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Διπολική Διαταραχή' : 'Bipolar Disorder'}</a>
+            <a href={langPrefix + "/diataraxes/agxodeis-diataraxes"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.anxiety_disorders}</a>
+            <a href={langPrefix + "/diataraxes/trd"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.disorder_trd}</a>
+            <a href={langPrefix + "/diataraxes/adhd-adult"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.adhd_adult}</a>
+            <a href={langPrefix + "/diataraxes/anoies-diataraxes-mnimis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.dementia_memory}</a>
+            <a href={langPrefix + "/diataraxes/dipoliki-diatarachi"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.bipolar_disorder}</a>
             <a href={langPrefix + "/diataraxes/katathlipsi"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.depression}</a>
-            <a href={langPrefix + "/diataraxes/ideopsychanagkastiki-diatarachi"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.ocd}</a>
-            <a href={langPrefix + "/diataraxes/diataraxes-proslipsis-trofis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Διαταραχές Πρόσληψης Τροφής' : 'Eating Disorders'}</a>
-            <a href={langPrefix + "/diataraxes/diataraxes-ypnou"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Διαταραχές Ύπνου' : 'Sleep Disorders'}</a>
-            <a href={langPrefix + "/diataraxes/pmdd"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">PMDD</a>
-            <a href={langPrefix + "/diataraxes/body-dysmorphic"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Σύμπλεγμα Θερσίτη (BDD)' : 'Body Dysmorphic (BDD)'}</a>
-            <a href={langPrefix + "/diataraxes/diatarachi-xrisis-alkool"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Διαταραχή Χρήσης Αλκοόλ' : 'Alcohol Use Disorder'}</a>
-            <a href={langPrefix + "/diataraxes/diatarachi-xrisis-kokainis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Διαταραχή Χρήσης Κοκαΐνης' : 'Cocaine Use Disorder'}</a>
-            <a href={langPrefix + "/diataraxes/psychosomatikes-ekdiloseis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Ψυχοσωματικές Εκδηλώσεις' : 'Psychosomatic Manifestations'}</a>
-            <a href={langPrefix + "/diataraxes/psychotikes-diataraxes"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{currentLocale === 'el' ? 'Ψυχωτικές Διαταραχές' : 'Psychotic Disorders'}</a>
+            <a href={langPrefix + "/diataraxes/ideopsychanagkastiki-diatarachi"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.disorder_ocd}</a>
+            <a href={langPrefix + "/diataraxes/diataraxes-proslipsis-trofis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.eating_disorders}</a>
+            <a href={langPrefix + "/diataraxes/diataraxes-ypnou"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.sleep_disorders}</a>
+            <a href={langPrefix + "/diataraxes/pmdd"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.pmdd}</a>
+            <a href={langPrefix + "/diataraxes/body-dysmorphic"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.body_dysmorphic}</a>
+            <a href={langPrefix + "/diataraxes/diatarachi-xrisis-alkool"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.alcohol_use_disorder}</a>
+            <a href={langPrefix + "/diataraxes/diatarachi-xrisis-kokainis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.cocaine_use_disorder}</a>
+            <a href={langPrefix + "/diataraxes/psychosomatikes-ekdiloseis"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.psychosomatic_manifestations}</a>
+            <a href={langPrefix + "/diataraxes/psychotikes-diataraxes"} class="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-700 rounded-lg">{labels.psychotic_disorders}</a>
           </div>
         </div>
 
@@ -325,14 +370,14 @@ const labels = t[currentLocale] || t.el;
             <span>{labels.disorders}</span>
             <span class="text-slate-400 text-sm">›</span>
           </a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/katathlipsi"}>{currentLocale === 'el' ? 'Κατάθλιψη' : 'Depression'}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/trd"}>{currentLocale === 'it' ? 'Depressione Resistente (TRD)' : (currentLocale === 'en' ? 'Treatment-Resistant Depression (TRD)' : 'Ανθεκτική Κατάθλιψη (TRD)')}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/agxodeis-diataraxes"}>{currentLocale === 'el' ? 'Αγχώδεις Διαταραχές' : 'Anxiety Disorders'}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/adhd-adult"}>{currentLocale === 'el' ? 'ΔΕΠΥ Ενηλίκων' : 'Adult ADHD'}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/dipoliki-diatarachi"}>{currentLocale === 'el' ? 'Διπολική Διαταραχή' : 'Bipolar Disorder'}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/ideopsychanagkastiki-diatarachi"}>{currentLocale === 'el' ? 'Ιδεοψυχαναγκαστική (OCD)' : 'OCD'}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/diataraxes-ypnou"}>{currentLocale === 'el' ? 'Διαταραχές Ύπνου' : 'Sleep Disorders'}</a>
-          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes"}>{currentLocale === 'el' ? 'Όλες οι Διαταραχές →' : 'All Disorders →'}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/katathlipsi"}>{labels.depression}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/trd"}>{labels.disorder_trd}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/agxodeis-diataraxes"}>{labels.anxiety_disorders}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/adhd-adult"}>{labels.adhd_adult}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/dipoliki-diatarachi"}>{labels.bipolar_disorder}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/ideopsychanagkastiki-diatarachi"}>{labels.disorder_ocd}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes/diataraxes-ypnou"}>{labels.sleep_disorders}</a>
+          <a class="flex items-center px-6 py-3 text-base text-slate-600 hover:text-blue-700 hover:bg-slate-50 rounded-xl transition-colors" href={langPrefix + "/diataraxes"}>{labels.all_disorders}</a>
         </div>
 
         <!-- Extras -->
