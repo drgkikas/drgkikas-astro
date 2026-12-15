@@ -4,8 +4,6 @@ description: "What is mPNS, how it helps regulate nerve circuits, and its role i
 order: 6
 ---
 
-# mPNS: Magnetic Peripheral Nerve Stimulation
-
 **mPNS** stands for *magnetic peripheral nerve stimulation*. It is a non-invasive form of neuromodulation that uses magnetic pulses to stimulate peripheral nerves involved in the transmission and maintenance of chronic pain.
 
 The goal of mPNS is not to mechanically "repair" a joint, tendon, or muscle. The objective is to help regulate pain nerve circuits: from the peripheral nerve to the spinal cord and finally to the brain. You can read more about [how neuromodulation works via rTMS](/en/rtms/core/ti-einai).

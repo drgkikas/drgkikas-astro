@@ -4,8 +4,6 @@ description: "Cos'è l'mPNS, come aiuta a regolare i circuiti nervosi e il suo r
 order: 6
 ---
 
-# mPNS: Stimolazione Magnetica dei Nervi Periferici
-
 **mPNS** sta per *magnetic peripheral nerve stimulation* (stimolazione magnetica dei nervi periferici). È una forma non invasiva di neuromodulazione che utilizza impulsi magnetici per stimolare i nervi periferici coinvolti nella trasmissione e nel mantenimento del dolore cronico.
 
 L'obiettivo dell'mPNS non είναι quello di "riparare" meccanicamente un'articolazione, un tendine o un muscolo. L'obiettivo è aiutare a regolare i circuiti nervosi del dolore: dal nervo periferico al midollo spinale e, infine, al cervello. Puoi leggere di più su [come funziona la neuromodulazione tramite rTMS](/it/rtms/core/ti-einai).

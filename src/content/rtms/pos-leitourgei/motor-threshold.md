@@ -1,5 +1,5 @@
 ---
-title: "Motor Threshold"
+title: "Κινητικός Ουδός (Motor Threshold)"
 description: "Motor threshold: υπολογίζοντας την ένταση στο rTMS. Εξατομίκευση θεραπείας για βέλτιστα αποτελέσματα."
 order: 30
 ---
