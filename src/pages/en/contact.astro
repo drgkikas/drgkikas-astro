@@ -22,6 +22,16 @@ const schemaBundle = JSON.stringify({
         "addressCountry": "GR"
       },
       "telephone": "+302118500016",
+      "geo": { "@type": "GeoCoordinates", "latitude": 37.9742166, "longitude": 23.7334182 },
+      "hasMap": "https://www.google.com/maps?cid=7576682984695849869",
+      "sameAs": ["https://www.google.com/maps?cid=7576682984695849869"],
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "09:00", "closes": "13:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "15:00", "closes": "20:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "16:00", "closes": "20:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "11:00", "closes": "18:00" }
+      ],
       "email": "contact@drgkikas.com"
     }
   ]
@@ -132,6 +142,21 @@ if (Astro.request.method === 'POST') {
                 <div class="flex-1">
                   <div class="text-xs font-bold text-slate-400 tracking-widest uppercase mb-0.5">E-mail</div>
                   <a href="mailto:contact@drgkikas.com" class="text-slate-900 font-bold text-lg hover:text-[#084a79] transition-colors">contact@drgkikas.com</a>
+                </div>
+              </div>
+              <hr class="border-slate-100" />
+
+              <!-- Opening hours (same as Google Business Profile) -->
+              <div class="flex items-start gap-4">
+                <div class="mt-1 w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center text-xl shrink-0 shadow-sm border border-slate-100">🕒</div>
+                <div class="flex-1">
+                  <div class="text-xs font-bold text-slate-400 tracking-widest uppercase mb-1">Opening Hours</div>
+                  <dl class="text-slate-700 text-sm space-y-1">
+                    <div class="flex justify-between gap-4"><dt class="font-semibold text-slate-900">Monday – Wednesday</dt><dd class="text-right">09:00–13:30, 15:00–20:30</dd></div>
+                    <div class="flex justify-between gap-4"><dt class="font-semibold text-slate-900">Thursday</dt><dd class="text-right">09:00–12:00, 16:00–20:30</dd></div>
+                    <div class="flex justify-between gap-4"><dt class="font-semibold text-slate-900">Friday</dt><dd class="text-right">11:00–18:00</dd></div>
+                    <div class="flex justify-between gap-4"><dt class="font-semibold text-slate-900">Saturday – Sunday</dt><dd class="text-right">Closed</dd></div>
+                  </dl>
                 </div>
               </div>
             </div>
