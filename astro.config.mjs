@@ -7,6 +7,10 @@ import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import fs from 'fs';
 import path from 'path';
+import { getPageDates, normalizePath } from './src/utils/page-dates.mjs';
+
+// Source-file dates per URL (from git history) for sitemap lastmod and schema dateModified
+const pageDates = getPageDates();
 
 // Helper to dynamically find all rTMS URLs from markdown content files at build time
 function getRtmsUrls() {
@@ -62,7 +66,10 @@ export default defineConfig({
     platformProxy: { enabled: false }
   }),
   vite: {
-    plugins: [tailwindcss()]
+    plugins: [tailwindcss()],
+    define: {
+      __PAGE_DATES__: JSON.stringify(pageDates)
+    }
   },
   integrations: [react(), sitemap({
     filter: (page) => (!page.endsWith('/pgx') || page.endsWith('/ypiresies/pgx')) && !page.includes('/ypiresies/rtms'),
@@ -72,6 +79,8 @@ export default defineConfig({
       if (item.url.endsWith('/') && item.url !== 'https://drgkikas.com/') {
         item.url = item.url.slice(0, -1);
       }
+      const dates = pageDates[normalizePath(new URL(item.url).pathname)];
+      if (dates) item.lastmod = dates.modified;
       return item;
     }
   })],

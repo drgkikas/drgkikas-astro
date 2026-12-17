@@ -35,6 +35,44 @@ const canonical = (rawCanonical.endsWith('/') && rawCanonical !== 'https://drgki
   : rawCanonical;
 const socialImageURL = new URL(image, 'https://drgkikas.com').href;
 
+// Page dates (git history, injected at build time) -> schema dateModified/datePublished.
+// Added only when the page's own schema carries no dates (articles keep their frontmatter dates).
+declare const __PAGE_DATES__: Record<string, { modified: string; published: string }>;
+const PAGE_TYPES = ['MedicalWebPage', 'WebPage', 'CollectionPage', 'AboutPage', 'ContactPage', 'ProfilePage', 'FAQPage'];
+let pathKey = Astro.url.pathname;
+try { pathKey = decodeURI(pathKey); } catch {}
+pathKey = pathKey.toLowerCase();
+if (pathKey.length > 1 && pathKey.endsWith('/')) pathKey = pathKey.slice(0, -1);
+const pageDates = (typeof __PAGE_DATES__ !== 'undefined' ? __PAGE_DATES__ : {})[pathKey || '/'];
+let finalSchema = schema;
+if (pageDates) {
+  const dateNode = { dateModified: pageDates.modified, datePublished: pageDates.published };
+  try {
+    if (schema) {
+      const parsed = JSON.parse(schema);
+      const nodes: any[] = Array.isArray(parsed) ? parsed : Array.isArray(parsed['@graph']) ? parsed['@graph'] : [parsed];
+      const hasDates = JSON.stringify(parsed).includes('"dateModified"');
+      if (!hasDates) {
+        const isType = (n: any, t: string) => [].concat(n?.['@type'] ?? []).includes(t as never);
+        const target = PAGE_TYPES.map(t => nodes.find(n => isType(n, t))).find(Boolean);
+        if (target) {
+          Object.assign(target, dateNode);
+        } else {
+          const pageNode = { '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, ...dateNode };
+          if (Array.isArray(parsed)) parsed.push({ '@context': 'https://schema.org', ...pageNode });
+          else if (Array.isArray(parsed['@graph'])) parsed['@graph'].push(pageNode);
+          else { finalSchema = JSON.stringify([parsed, { '@context': 'https://schema.org', ...pageNode }]); }
+        }
+        if (finalSchema === schema) finalSchema = JSON.stringify(parsed);
+      }
+    } else {
+      finalSchema = JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${canonical}#webpage`, url: canonical, name: title, ...dateNode });
+    }
+  } catch {
+    finalSchema = schema;
+  }
+}
+
 // Dynamic Hreflang Logic
 const pathname = Astro.url.pathname;
 let basePath = pathname;
@@ -130,7 +168,7 @@ const isMultilingual =
     {Astro.url.hostname.includes('pages.dev') && (
       <meta name="robots" content="noindex, nofollow" />
     )}
-    {schema && <script type="application/ld+json" set:html={schema} />}
+    {finalSchema && <script type="application/ld+json" set:html={finalSchema} />}
     <!-- [Ahrefs Analytics Script] - Safely removable -->
     <script src="https://analytics.ahrefs.com/analytics.js" data-key="hKDhDXLoXZvN5sqL6+g1ew" async></script>
     <!-- [/Ahrefs Analytics Script] -->
