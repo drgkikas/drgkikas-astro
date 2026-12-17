@@ -14,7 +14,7 @@ const schemaBundle = JSON.stringify({
       "givenName": "Paschalis",
       "familyName": "Gkikas",
       "alternateName": ["Πασχάλης Γκίκας", "Dr. Paschalis Gkikas", "Dr Gkikas"],
-      "disambiguatingDescription": "Psychiatrist and psychotherapist in Athens, with a private practice near Syntagma. Specialization: rTMS and pharmacogenomics.",
+      "disambiguatingDescription": "Psychiatrist and psychotherapist in Athens, with a private practice near Syntagma. Co-founder and Medical Director of Smart CNS Center. Specialization: rTMS and pharmacogenomics.",
       "jobTitle": "Psychiatrist - Psychotherapist",
       "medicalSpecialty": "https://schema.org/Psychiatric",
       "knowsLanguage": ["el", "en", "it"],
@@ -22,7 +22,10 @@ const schemaBundle = JSON.stringify({
       "image": "https://drgkikas.com/images/iatros-profile.png",
       "telephone": "+302118500016",
       "sameAs": ["https://www.linkedin.com/in/paschalisgkikas/"],
-      "worksFor": { "@id": "https://drgkikas.com/#clinic" }
+      "worksFor": [
+        { "@id": "https://drgkikas.com/#clinic" },
+        { "@id": "https://drgkikas.com/#smartcns" }
+      ]
     },
     {
       "@type": ["MedicalClinic", "MedicalOrganization", "Organization"],
@@ -41,6 +44,22 @@ const schemaBundle = JSON.stringify({
       },
       "telephone": "+302118500016",
       "medicalSpecialty": "https://schema.org/Psychiatric"
+    },
+    {
+      "@type": ["MedicalClinic", "MedicalOrganization"],
+      "@id": "https://drgkikas.com/#smartcns",
+      "name": "Smart CNS Center",
+      "url": "https://smartcns.gr",
+      "description": "Specialized psychiatric center with emphasis on Neuromodulation (rTMS, tDCS), Pharmacogenomics, Psychotherapy and Light Therapy.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "15A Xenofontos Street",
+        "addressLocality": "Athens",
+        "postalCode": "105 57",
+        "addressCountry": "GR"
+      },
+      "medicalSpecialty": "https://schema.org/Psychiatric",
+      "founder": { "@id": "https://drgkikas.com/#physician" }
     },
     {
       "@type": "WebSite",
