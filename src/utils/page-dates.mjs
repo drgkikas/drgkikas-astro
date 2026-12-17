@@ -42,8 +42,18 @@ export function normalizePath(p) {
 export function getPageDates() {
   const map = {};
   try {
-    const shallow = execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim();
-    if (shallow !== 'false') return map;
+    let shallow = execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim();
+    // CI builds (Cloudflare Workers Builds / Pages) clone shallowly: fetch the full history once
+    if (shallow !== 'false' && (process.env.WORKERS_CI || process.env.CF_PAGES || process.env.CI)) {
+      try {
+        execSync('git fetch --unshallow --quiet', { stdio: 'ignore', timeout: 120000 });
+        shallow = execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim();
+      } catch {}
+    }
+    if (shallow !== 'false') {
+      console.warn('[page-dates] git history is shallow: sitemap lastmod and schema dates skipped');
+      return map;
+    }
     const log = execSync(
       'git -c core.quotepath=false log --format=@@%cI --name-only -- src/pages src/content',
       { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }
@@ -61,7 +71,9 @@ export function getPageDates() {
       else map[key].published = date;
     }
   } catch {
+    console.warn('[page-dates] git not available: sitemap lastmod and schema dates skipped');
     return {};
   }
+  console.log(`[page-dates] dates for ${Object.keys(map).length} paths`);
   return map;
 }
