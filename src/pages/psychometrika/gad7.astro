@@ -3,6 +3,7 @@ export const prerender = false;
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/UI/Header.astro';
 import Footer from '../../components/UI/Footer.astro';
+import TestNextStep from '../../components/UI/TestNextStep.astro';
 import Gad7 from '../../components/Tests/Gad7';
 
 const canonicalURL = "https://drgkikas.com/psychometrika/gad7";
@@ -37,20 +38,20 @@ const schemaBundle = JSON.stringify({
 ---
 
 <Layout
-  title="GAD-7 — Κλίμακα Γενικευμένου Άγχους & Τεστ"
+  title="GAD-7 στα Ελληνικά: Τεστ Άγχους"
   description="Αξιολογήστε τα επίπεδα άγχους με το GAD-7. Άμεσα αποτελέσματα και ερμηνεία στο email σας."
   canonicalURL={canonicalURL}
   schema={schemaBundle}
 >
   <Header />
   <main class="min-h-screen bg-slate-50 py-24">
-    <h1 class="sr-only">GAD-7 — Κλίμακα Γενικευμένου Άγχους</h1>
     <div class="max-w-2xl mx-auto px-4 sm:px-6 mt-12">
 
       <div class="mb-8">
         <a href="/psychometrika" class="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-blue-600 transition-colors mb-6">
           ← Όλα τα ερωτηματολόγια
         </a>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight mb-6">Τεστ Άγχους (GAD-7)</h1>
         <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-700">
           <strong>Σημείωση:</strong> Αυτό το ερωτηματολόγιο δεν αποτελεί διαγνωστικό εργαλείο και δεν υποκαθιστά την κλινική αξιολόγηση από ειδικό.
         </div>
@@ -59,6 +60,8 @@ const schemaBundle = JSON.stringify({
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
         <Gad7 client:load />
       </div>
+
+      <TestNextStep>Το τεστ δίνει μια ένδειξη, όχι διάγνωση. Διαβάστε για τις <a href="/diataraxes/agxodeis-diataraxes">αγχώδεις διαταραχές</a> ή για την <a href="/ypiresies/psychotherapeia">ψυχοθεραπεία στην Αθήνα</a>.</TestNextStep>
 
     </div>
   </main>

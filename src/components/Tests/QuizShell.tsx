@@ -16,6 +16,7 @@ interface Props {
   getAnswers: (raw: (number | string | boolean | null)[]) => unknown;
   renderResults: (scoreJson: Record<string, unknown>, level: string) => React.ReactNode;
   progressNote?: string;
+  renderAfterQuestion?: (index: number, value: number | string | boolean | null) => React.ReactNode;
 }
 
 const APPT_LINK = 'https://appt.link/meet-with-paschalis-gkikas/therapy-session';
@@ -63,7 +64,7 @@ function CtaBlock({ level }: { level: string }) {
   );
 }
 
-export default function QuizShell({ testName, title, subtitle, questions, getAnswers, renderResults, progressNote }: Props) {
+export default function QuizShell({ testName, title, subtitle, questions, getAnswers, renderResults, progressNote, renderAfterQuestion }: Props) {
   const [raw, setRaw] = useState<(number | string | boolean | null)[]>(Array(questions.length).fill(null));
   const [email, setEmail] = useState('');
   const [state, setState] = useState<'quiz' | 'submitting' | 'done' | 'error'>('quiz');
@@ -190,6 +191,7 @@ export default function QuizShell({ testName, title, subtitle, questions, getAns
                   </button>
                 ))}
               </div>
+              {renderAfterQuestion?.(i, cur)}
             </div>
           );
         })}

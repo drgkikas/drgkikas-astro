@@ -7,15 +7,17 @@ import Footer from '../../components/UI/Footer.astro';
 const tests = [
   {
     slug: 'dass21',
+    cta: 'Κάνε το τεστ DASS-21',
     title: 'DASS-21',
     subtitle: 'Κατάθλιψη, Άγχος & Stress',
-    description: 'Μετρά την ένταση συμπτωμάτων κατάθλιψης, άγχους και stress τις τελευταίες εβδομάδες σε τρεις ξεχωριστές κλίμακες.',
+    description: 'Μετρά την ένταση συμπτωμάτων κατάθλιψης, άγχους και stress κατά την παρελθούσα εβδομάδα σε τρεις ξεχωριστές κλίμακες.',
     questions: 21,
     minutes: 5,
     badge: 'Κατάθλιψη · Άγχος · Stress',
   },
   {
     slug: 'phq9',
+    cta: 'Κάνε το τεστ κατάθλιψης',
     title: 'PHQ-9',
     subtitle: 'Κατάθλιψη',
     description: 'Διεθνώς αναγνωρισμένη κλίμακα για ανίχνευση και αξιολόγηση βαρύτητας καταθλιπτικών συμπτωμάτων.',
@@ -25,6 +27,7 @@ const tests = [
   },
   {
     slug: 'gad7',
+    cta: 'Κάνε το τεστ άγχους',
     title: 'GAD-7',
     subtitle: 'Γενικευμένο Άγχος',
     description: 'Αξιολογεί την ένταση και τη συχνότητα του γενικευμένου άγχους καθώς και τον αντίκτυπό του στην καθημερινότητα.',
@@ -34,6 +37,7 @@ const tests = [
   },
   {
     slug: 'mdq',
+    cta: 'Κάνε το τεστ διπολικής διαταραχής',
     title: 'MDQ',
     subtitle: 'Διπολική Διαταραχή',
     description: 'Ανιχνεύει ενδείξεις εναλλαγών διάθεσης και υπομανιακών/μανιακών επεισοδίων μέσω 3 κλιμακωτών πυλών.',
@@ -43,6 +47,7 @@ const tests = [
   },
   {
     slug: 'asrs',
+    cta: 'Κάνε το τεστ ΔΕΠΥ ενηλίκων',
     title: 'ASRS-v1.1',
     subtitle: 'ADHD Ενηλίκων',
     description: 'Κλίμακα αυτοαναφοράς για ADHD ενηλίκων (WHO). Αξιολογεί απροσεξία και υπερκινητικότητα/παρορμητικότητα.',
@@ -52,6 +57,7 @@ const tests = [
   },
   {
     slug: 'audit',
+    cta: 'Κάνε το τεστ χρήσης αλκοόλ',
     title: 'AUDIT',
     subtitle: 'Διαταραχή Χρήσης Αλκοόλ',
     description: 'Εργαλείο του Παγκόσμιου Οργανισμού Υγείας για ανίχνευση επικίνδυνης ή επιβλαβούς χρήσης αλκοόλ.',
@@ -61,6 +67,7 @@ const tests = [
   },
   {
     slug: 'pcl5',
+    cta: 'Κάνε το τεστ μετατραυματικού στρες',
     title: 'PCL-5',
     subtitle: 'Μετατραυματικό Στρες (PTSD)',
     description: 'Μετρά την ένταση συμπτωμάτων μετατραυματικού στρες σε 4 clusters βάσει DSM-5 κριτηρίων.',
@@ -156,7 +163,7 @@ const schemaBundle = JSON.stringify({
               href={`/psychometrika/${test.slug}`}
               class="block w-full text-center py-3 px-5 bg-blue-700 text-white text-sm font-semibold rounded-xl hover:bg-blue-800 transition-colors shadow-sm"
             >
-              Συμπλήρωσε το ερωτηματολόγιο →
+              {test.cta} →
             </a>
           </div>
         ))}

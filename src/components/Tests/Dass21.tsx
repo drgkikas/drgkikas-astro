@@ -43,7 +43,7 @@ export default function Dass21() {
     <QuizShell
       testName="dass21"
       title="DASS-21"
-      subtitle="Αξιολόγηση κατάθλιψης, άγχους και stress τις τελευταίες 2 εβδομάδες"
+      subtitle="Αξιολόγηση κατάθλιψης, άγχους και stress κατά την παρελθούσα εβδομάδα"
       progressNote="Κάθε ερώτηση αφορά το πώς νιώσατε κατά την παρελθούσα εβδομάδα"
       questions={questions}
       getAnswers={raw => raw.map(v => (v ?? 0) as number)}

@@ -36,6 +36,18 @@ export default function Phq9() {
         options: phq9Options,
       }))}
       getAnswers={raw => raw.map(v => (v ?? 0) as number)}
+      renderAfterQuestion={(index, value) =>
+        index === 8 && typeof value === 'number' && value > 0 ? (
+          <div role="alert" className="mt-4 bg-red-50 border border-red-200 rounded-lg p-4 text-sm text-red-800 leading-relaxed">
+            <p className="font-semibold">Δεν χρειάζεται να το περάσετε μόνος/η.</p>
+            <p className="mt-1">
+              Μην περιμένετε τα αποτελέσματα. Καλέστε τώρα τη Γραμμή Παρέμβασης για την Αυτοκτονία{' '}
+              <a href="tel:1018" className="font-bold underline">1018</a> (24 ώρες). Αν κινδυνεύετε άμεσα, καλέστε το{' '}
+              <a href="tel:112" className="font-bold underline">112</a>.
+            </p>
+          </div>
+        ) : null
+      }
       renderResults={(s, level) => {
         const q9Flag = s.q9_flag as boolean;
         const total = s.total as number;
@@ -52,7 +64,7 @@ export default function Phq9() {
             {q9Flag && (
               <div className="bg-red-50 border border-red-200 rounded-lg p-4">
                 <p className="text-sm text-red-700 font-medium">
-                  Έχετε αναφέρει σκέψεις αυτοτραυματισμού. Αν χρειάζεστε υποστήριξη άμεσα, καλέστε τη <strong>γραμμή 10306</strong> (24ωρη, δωρεάν).
+                  Έχετε αναφέρει σκέψεις αυτοτραυματισμού. Αν χρειάζεστε υποστήριξη άμεσα, καλέστε τη <strong>Γραμμή Παρέμβασης για την Αυτοκτονία 1018</strong> (24 ώρες) ή, σε άμεσο κίνδυνο, το <strong>112</strong>.
                 </p>
               </div>
             )}

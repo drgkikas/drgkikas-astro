@@ -3,6 +3,7 @@ export const prerender = false;
 import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/UI/Header.astro';
 import Footer from '../../components/UI/Footer.astro';
+import TestNextStep from '../../components/UI/TestNextStep.astro';
 import Phq9 from '../../components/Tests/Phq9';
 
 const canonicalURL = "https://drgkikas.com/psychometrika/phq9";
@@ -37,28 +38,33 @@ const schemaBundle = JSON.stringify({
 ---
 
 <Layout
-  title="PHQ-9 — Κλίμακα Κατάθλιψης & Αξιολόγηση Βαρύτητας"
+  title="PHQ-9 στα Ελληνικά: Τεστ Κατάθλιψης"
   description="Αξιολογήστε τα συμπτώματα κατάθλιψης με το PHQ-9. Άμεσα αποτελέσματα και ερμηνεία στο email σας."
   canonicalURL={canonicalURL}
   schema={schemaBundle}
 >
   <Header />
   <main class="min-h-screen bg-slate-50 py-24">
-    <h1 class="sr-only">PHQ-9 — Κλίμακα Κατάθλιψης</h1>
     <div class="max-w-2xl mx-auto px-4 sm:px-6 mt-12">
 
       <div class="mb-8">
         <a href="/psychometrika" class="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-blue-600 transition-colors mb-6">
           ← Όλα τα ερωτηματολόγια
         </a>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight mb-6">Τεστ Κατάθλιψης (PHQ-9)</h1>
         <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-700">
           <strong>Σημείωση:</strong> Αυτό το ερωτηματολόγιο δεν αποτελεί διαγνωστικό εργαλείο και δεν υποκαθιστά την κλινική αξιολόγηση από ειδικό.
         </div>
+        <p class="mt-3 text-sm text-slate-600">
+          Αν σκέφτεστε να βλάψετε τον εαυτό σας, καλέστε τώρα το <a href="tel:1018" class="font-semibold underline">1018</a> (24 ώρες) ή, σε άμεσο κίνδυνο, το <a href="tel:112" class="font-semibold underline">112</a>.
+        </p>
       </div>
 
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
         <Phq9 client:load />
       </div>
+
+      <TestNextStep>Το τεστ δίνει μια ένδειξη, όχι διάγνωση. Διαβάστε για τα <a href="/diataraxes/katathlipsi">συμπτώματα και τη θεραπεία της κατάθλιψης</a> ή δείτε πώς γίνεται η <a href="/ypiresies/psychiatriki-parakolouthisi">ψυχιατρική παρακολούθηση</a>.</TestNextStep>
 
     </div>
   </main>
