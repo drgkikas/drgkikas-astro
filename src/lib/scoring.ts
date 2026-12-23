@@ -114,26 +114,23 @@ export function scoreMdq(answers: { partA: boolean[]; partB: boolean; partC: str
 // ASRS-v1.1
 // ─────────────────────────────────────────────────────────────
 // answers: number[18], values 0–4
-// Q1-4 (idx 0-3): positive if >= 3
-// Q5-6 (idx 4-5): positive if >= 2
+// Μέρος Α, Q1-3 (idx 0-2): positive if >= 2 (Μερικές φορές)
+// Μέρος Α, Q4-6 (idx 3-5): positive if >= 3 (Συχνά)
+// scale_version 2: σωστή σειρά και όρια. Εγγραφές χωρίς scale_version έχουν την παλιά, λανθασμένη σειρά.
 export function scoreAsrs(answers: number[]): ScoreResult {
-  const posA14 = answers.slice(0, 4).filter(v => v >= 3).length;
-  const posA56 = answers.slice(4, 6).filter(v => v >= 2).length;
-  const totalPositiveA = posA14 + posA56;
+  const posA13 = answers.slice(0, 3).filter(v => v >= 2).length;
+  const posA46 = answers.slice(3, 6).filter(v => v >= 3).length;
+  const totalPositiveA = posA13 + posA46;
   const partAResult = totalPositiveA >= 4 ? 'positive' : 'negative';
   const partBTotal = answers.slice(6).reduce((s, v) => s + v, 0);
-
-  let subtype = 'mixed';
-  if (posA14 >= 3 && posA56 < 2) subtype = 'inattentive';
-  if (posA56 >= 2 && posA14 < 3) subtype = 'hyperactive';
 
   return {
     score_json: {
       part_a_positive: totalPositiveA,
       part_a_result: partAResult,
       part_b_total: partBTotal,
-      subtype,
       result: partAResult,
+      scale_version: 2,
     },
     level: partAResult,
   };

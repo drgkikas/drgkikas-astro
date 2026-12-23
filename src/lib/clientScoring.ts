@@ -50,15 +50,13 @@ function scoreMdq(answers: { partA:boolean[]; partB:boolean; partC:string }) {
   return { level: result, score_json: { part_a_yes_count:partAYes, part_b_same_time:answers.partB, part_c_problem:answers.partC, gate1, gate2, gate3, result } };
 }
 function scoreAsrs(answers: number[]) {
-  const posA14 = answers.slice(0,4).filter(v=>v>=3).length;
-  const posA56 = answers.slice(4,6).filter(v=>v>=2).length;
-  const total = posA14+posA56;
+  // Μέρος Α: ερωτήσεις 1-3 θετικές από 2 (Μερικές φορές), 4-6 από 3 (Συχνά)
+  const posA13 = answers.slice(0,3).filter(v=>v>=2).length;
+  const posA46 = answers.slice(3,6).filter(v=>v>=3).length;
+  const total = posA13+posA46;
   const result = total>=4?'positive':'negative';
   const partBTotal = answers.slice(6).reduce((s,v)=>s+v,0);
-  let subtype = 'mixed';
-  if(posA14>=3&&posA56<2) subtype='inattentive';
-  if(posA56>=2&&posA14<3) subtype='hyperactive';
-  return { level: result, score_json: { part_a_positive:total, part_a_result:result, part_b_total:partBTotal, subtype, result } };
+  return { level: result, score_json: { part_a_positive:total, part_a_result:result, part_b_total:partBTotal, result, scale_version:2 } };
 }
 function scoreAudit(answers: number[]) {
   const total = answers.reduce((s,v)=>s+v,0);
