@@ -91,7 +91,7 @@ const schemaBundle = JSON.stringify({
 });
 ---
 
-<Layout schema={schemaBundle} title={`${entry.data.title} | rTMS`} description={isServicePage && entry.data.metaDescription ? entry.data.metaDescription : entry.data.description} metaDescription={entry.data.metaDescription} canonicalURL={canonicalURL}>
+<Layout schema={schemaBundle} title={entry.data.seoTitle ?? `${entry.data.title} | rTMS`} description={isServicePage && entry.data.metaDescription ? entry.data.metaDescription : entry.data.description} metaDescription={entry.data.metaDescription} canonicalURL={canonicalURL}>
   <Header />
   
   <div class="pt-24 pb-20 bg-slate-50 min-h-screen">
