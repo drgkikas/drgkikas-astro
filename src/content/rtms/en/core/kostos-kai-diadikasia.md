@@ -1,6 +1,7 @@
 ---
 title: "rTMS: Cost and Procedure"
 description: "Everything you need to know before starting rTMS treatment at Smart CNS Center: duration, sessions, initial assessment, and how the final cost is determined."
+metaDescription: "rTMS cost in Athens: about €70 per session, depending on the protocol. First visit €100, deducted if you start treatment."
 order: 30
 ---
 
