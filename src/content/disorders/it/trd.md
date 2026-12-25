@@ -91,6 +91,8 @@ La [rTMS](/it/rtms/core/ti-einai) è una terapia approvata dalla FDA per il trat
 - **Protocollo Accelerato SNT (SAINT):** iTBS ad alte dosi con neuroimaging funzionale completato in soli 5 giorni. Nello studio di Cole et al. (2022) la remissione ha raggiunto il 79% entro 4 settimane (approvato FDA nel 2022) [[8]](#ref-8).
 - L'effetto collaterale più comune è un lieve mal di testa passeggero [[7]](#ref-7).
 
+Vedi anche [come si svolge la rTMS e quanto costa](/it/rtms/core/kostos-kai-diadikasia).
+
 ---
 
 ## Confronto tra Ketamina e Terapia Elettroconvulsivante (TEC)

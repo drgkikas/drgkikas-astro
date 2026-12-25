@@ -1,10 +1,13 @@
 ---
 title: "Treatment-Resistant Depression (TRD)"
+seoTitle: "rTMS for Treatment-Resistant Depression in Athens (TRD)"
 description: "Treatment-resistant depression (TRD): when antidepressants do not help sufficiently. rTMS as a modern, clinically indicated treatment option."
 order: 20
 ---
 
 Treatment-Resistant Depression (TRD) is defined as major depressive disorder that has not responded adequately to at least two courses of antidepressant treatment, given at adequate dose and duration, usually at least 4–6 weeks each, during the current depressive episode. It is one of the main indications for rTMS in depression.
+
+For all treatment options, read our [guide to treatment-resistant depression](/en/diataraxes/trd).
 
 ## Why it matters
 

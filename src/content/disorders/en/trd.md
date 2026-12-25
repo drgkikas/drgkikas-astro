@@ -92,6 +92,8 @@ Magnetic pulses stimulate underactive cortical networks (specifically the [left 
 - Response is systematically measured using standardized depression scales (such as [PHQ-9](/psychometrika/phq9)).
 - The most common side effect is mild, transient scalp discomfort or headache [[7]](#ref-7).
 
+See also [how rTMS is done and how much it costs](/en/rtms/core/kostos-kai-diadikasia).
+
 ---
 
 ## Comparing Ketamine and Electroconvulsive Therapy (ECT)

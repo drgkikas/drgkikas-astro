@@ -1,11 +1,14 @@
 ---
 title: "Depressione resistente al trattamento (TRD)"
+seoTitle: "rTMS per la depressione resistente ad Atene (TRD)"
 description: "Depressione resistente al trattamento (TRD): quando gli antidepressivi non aiutano in modo sufficiente. La rTMS come opzione terapeutica moderna e clinicamente indicata."
 metaDescription: "rTMS per la depressione resistente (TRD): efficacia clinica, protocolli approvati e meccanismi di neuromodulazione quando i farmaci non bastano."
 order: 20
 ---
 
 La depressione resistente al trattamento, o Treatment-Resistant Depression (TRD), è definita come un disturbo depressivo maggiore che non ha risposto adeguatamente ad almeno due cicli di trattamento antidepressivo, somministrati a dose e durata adeguate, di solito almeno 4–6 settimane ciascuno, durante l’episodio depressivo in corso. È una delle principali indicazioni per la rTMS nella depressione.
+
+Per tutte le opzioni terapeutiche, leggi la [guida alla depressione resistente al trattamento](/it/diataraxes/trd).
 
 ## Perché è importante
 
