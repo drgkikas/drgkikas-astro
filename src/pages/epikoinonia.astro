@@ -327,6 +327,7 @@ if (Astro.request.method === 'POST') {
           form.classList.add('hidden');
           formDesc?.classList.add('hidden');
           successMsg?.classList.remove('hidden');
+          (window as any).gtag?.('event', 'form_submit_success');
           window.scrollTo({ top: form.offsetTop - 100, behavior: 'smooth' });
         } else {
           throw new Error(result.error || 'Submission failed');

@@ -141,6 +141,17 @@ const labels = t[currentLocale] || t.el;
 
     initGA4();
 
+    // Κλικ στα τηλέφωνα του ιατρείου. Χωρίς παραμέτρους και χωρίς άλλους αριθμούς.
+    var CLINIC_PHONES = ['2118500016', '6940308700'];
+    document.addEventListener('click', function(event) {
+      var link = event.target instanceof Element ? event.target.closest('a[href^="tel:"]') : null;
+      if (!link) return;
+      var number = link.getAttribute('href').replace(/\D/g, '').replace(/^(00)?30(?=\d{10}$)/, '');
+      if (CLINIC_PHONES.indexOf(number) !== -1) {
+        window.gtag('event', 'phone_click');
+      }
+    });
+
     // 5. Banner UI handlers
     function initBannerUI() {
       var banner = document.getElementById('cookie-consent-banner');
